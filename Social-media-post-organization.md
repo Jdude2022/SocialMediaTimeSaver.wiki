@@ -2,25 +2,20 @@
 
 ## 1 week
 pros: Not to much planning since it only forecasts one week out.  
-      Would be great for an overview.  
+      Would be great for an overview.   
+
 cons: Can get lost in the sauce, and will repeat topics constently.   
+
 EX: 
-```mermaid
-    classDiagram
-        Monday :  Topic
-        Monday : Garfield Meme()
-        Tuesday : Topic
-        Tuesday : Tech Tuesday()
-        Wednesday : Topic
-        Wendsday : Cool recent tech()
-        Thursday : Topic
-        Thursday : I am Smart hire me()
-        Friday : Topic
-        Friday : End of week meme()
-```
+| Monday  | Tuesday  | Wednesday  | Thursday  | Friday  |
+|---|---|---|---|---|
+|  Garfield Meme  | Tech Tuesday  | Wacky Tech Wednesday  | Im pretty awesome Thursday  | End of week Meme |
 ## 2 week
 
-
+| Week  | Monday  | Tuesday  | Wednesday  | Thursday  | Friday  |
+|---|---|---|---|---|---|
+| 1  | Garfield Meme   | Intro cool topic  | Wacky Wednesday  | Cool Topic 2  | End of week Meme  |
+| 2 | Mondays...  | Cool topic 3 (final)  | Hump day meme  | I am pretty awesome  |  End of week meme  |
 ## Month 
 
 
