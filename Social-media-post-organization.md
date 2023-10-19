@@ -1,6 +1,7 @@
 # Social media planner time frames.
 
-## Ongoing thoughts: So personally Im liking art, music, gamedev, python. So I do want to blend those topics into this Planner. With anything short of a month long schedule I do not know if my thoughts will come off coherent. 
+## Ongoing thoughts: 
+So personally Im liking art, music, gamedev, python. So I do want to blend those topics into this Planner. With anything short of a month long schedule I do not know if my thoughts will come off coherent. 
 
 
 ## 1 week
